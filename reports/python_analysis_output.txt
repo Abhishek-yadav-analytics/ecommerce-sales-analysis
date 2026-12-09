@@ -1,0 +1,74 @@
+Rows: 500
+Duplicate order IDs: 0
+Missing values by column:
+ order_id            0
+order_date          0
+category            0
+subcategory         0
+product             0
+region              0
+city                0
+quantity            0
+unit_price_inr      0
+discount_pct        0
+sales_inr           0
+cost_inr            0
+profit_inr          0
+payment_method      0
+customer_segment    0
+dtype: int64
+Date range: 2025-01-02 to 2025-12-31
+Rows with sales calculation mismatch: 0
+Rows with profit calculation mismatch: 0
+
+OVERALL KPIs
+{'orders': 500, 'units': 1255, 'sales_inr': np.float64(8304443.5), 'profit_inr': np.float64(3005221.09), 'average_order_value_inr': np.float64(16608.89), 'profit_margin_pct': np.float64(36.19)}
+
+BY CATEGORY
+                orders  sales_inr  profit_inr  profit_margin_pct
+category                                                        
+Electronics         96  5550813.5  2028252.00              36.54
+Home & Kitchen      90  1418798.0   497499.14              35.06
+Sports             112   626848.0   228911.35              36.52
+Fashion            104   453696.0   161284.33              35.55
+Beauty              98   254288.0    89274.27              35.11
+
+BY REGION
+        orders  sales_inr  profit_inr  profit_margin_pct
+region                                                  
+South      132  2435981.0   886479.99              36.39
+West       137  2139345.5   764247.53              35.72
+East       117  2046599.0   726470.57              35.50
+North      114  1682518.0   628023.00              37.33
+
+BY CUSTOMER_SEGMENT
+                  orders  sales_inr  profit_inr  profit_margin_pct
+customer_segment                                                  
+Loyalty              158  3133487.5  1136370.42              36.27
+New                  187  2800196.5   976005.05              34.85
+Returning            155  2370759.5   892845.62              37.66
+
+BY PAYMENT_METHOD
+                  orders  sales_inr  profit_inr  profit_margin_pct
+payment_method                                                    
+Cash on Delivery     108  2158310.5   733177.47              33.97
+Net Banking          108  1830812.5   660967.58              36.10
+Debit Card            96  1504168.0   574857.43              38.22
+Credit Card           99  1427687.5   526239.85              36.86
+UPI                   89  1383465.0   509978.76              36.86
+
+MONTHLY TREND
+            orders  sales_inr  profit_inr
+order_date                               
+2025-01         44   912003.0   350632.88
+2025-02         30   793846.0   309581.52
+2025-03         53  1178561.5   419304.28
+2025-04         41   473506.0   172491.70
+2025-05         38   287670.5   101420.68
+2025-06         34   669168.0   224325.97
+2025-07         45   599095.0   200310.61
+2025-08         45   722063.5   290303.16
+2025-09         43   544624.0   219038.93
+2025-10         31   430377.5   144226.80
+2025-11         43   736451.5   237786.66
+2025-12         53   957077.0   335797.90
