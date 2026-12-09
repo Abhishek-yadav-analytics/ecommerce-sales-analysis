@@ -73,6 +73,10 @@ The SQL and Python analysis has been executed successfully in GitHub Actions usi
 - [SQL and Python findings with recommendations](docs/SQL_PYTHON_FINDINGS.md)
 - [Successful GitHub Actions run](https://github.com/Abhishek-yadav-analytics/ecommerce-sales-analysis/actions/runs/48267265050)
 
+## Interactive browser dashboard
+
+An interactive HTML dashboard is included as a browser-based alternative to Power BI. Download [ecommerce_interactive_dashboard.html](dashboard/ecommerce_interactive_dashboard.html) and open it in a browser with an internet connection (Chart.js is loaded from a CDN). It includes KPI cards, month/category/region/customer-segment filters, sales trends, category and region charts, and a top-products table. **This is not a `.pbix` file.**
+
 ## Dashboard preview
 
 ![Static e-commerce dashboard preview](dashboard/ecommerce_dashboard_preview.svg)
