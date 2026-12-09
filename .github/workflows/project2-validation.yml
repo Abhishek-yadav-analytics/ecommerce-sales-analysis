@@ -1,0 +1,77 @@
+name: Project 2 - SQL and Python validation
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: ecommerce
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d ecommerce"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      PGDATABASE: ecommerce
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies and PostgreSQL client
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pandas
+          sudo apt-get update
+          sudo apt-get install -y postgresql-client
+
+      - name: Run Python analysis and data-quality checks
+        run: |
+          mkdir -p reports
+          python python/analysis.py > reports/python_analysis_output.txt 2>&1
+          cat reports/python_analysis_output.txt
+
+      - name: Create PostgreSQL table and load all 500 CSV records
+        run: |
+          psql -v ON_ERROR_STOP=1 -f sql/schema.sql
+          psql -v ON_ERROR_STOP=1 -c "\\copy ecommerce_orders FROM 'data/orders.csv' WITH (FORMAT csv, HEADER true)"
+          psql -v ON_ERROR_STOP=1 -c "SELECT COUNT(*) AS loaded_rows, COUNT(DISTINCT order_id) AS unique_orders FROM ecommerce_orders;"
+
+      - name: Execute all PostgreSQL business analysis queries
+        run: |
+          psql -v ON_ERROR_STOP=1 -f sql/analysis_queries.sql > reports/sql_analysis_output.txt 2>&1
+          cat reports/sql_analysis_output.txt
+
+      - name: Save execution results in the repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports
+          if git diff --cached --quiet; then
+            echo "No report changes to commit."
+          else
+            git commit -m "Add executed Project 2 SQL and Python validation results"
+            git push
+          fi
