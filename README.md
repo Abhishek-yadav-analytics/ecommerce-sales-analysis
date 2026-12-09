@@ -65,6 +65,14 @@ A GitHub Actions workflow runs the Python data-quality analysis and PostgreSQL b
 4. Run [python/analysis.py](python/analysis.py) to reproduce the headline metrics and grouped summaries.
 5. Use [dashboard/DASHBOARD_BUILD_GUIDE.md](dashboard/DASHBOARD_BUILD_GUIDE.md) and [powerbi/ecommerce_measures.dax](powerbi/ecommerce_measures.dax) to build the Power BI report.
 
+## Executed analysis results
+
+The SQL and Python analysis has been executed successfully in GitHub Actions using PostgreSQL 16 and Python 3.12. The output files are committed here:
+- [Python analysis output](reports/python_analysis_output.txt)
+- [PostgreSQL query results](reports/sql_analysis_output.txt)
+- [SQL and Python findings with recommendations](docs/SQL_PYTHON_FINDINGS.md)
+- [Successful GitHub Actions run](https://github.com/Abhishek-yadav-analytics/ecommerce-sales-analysis/actions/runs/48267265050)
+
 ## Dashboard preview
 
 ![Static e-commerce dashboard preview](dashboard/ecommerce_dashboard_preview.svg)
