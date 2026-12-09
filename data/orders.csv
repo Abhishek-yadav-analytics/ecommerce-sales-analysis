@@ -1,0 +1,501 @@
+order_id,order_date,category,subcategory,product,region,city,quantity,unit_price_inr,discount_pct,sales_inr,cost_inr,profit_inr,payment_method,customer_segment
+ORD00001,2025-07-08,Home & Kitchen,Kitchenware,Cookware Set,East,Patna,4,9030,5,34314.00,18088.95,16225.05,Net Banking,New
+ORD00002,2025-03-30,Fashion,Footwear,Sneakers,South,Bengaluru,1,2020,5,1919.00,1138.77,780.23,UPI,Loyalty
+ORD00003,2025-08-07,Beauty,Skincare,Moisturizer,North,Lucknow,3,280,10,756.00,520.31,235.69,Credit Card,Loyalty
+ORD00004,2025-03-16,Fashion,Women's Clothing,Kurti,South,Bengaluru,1,810,15,688.50,465.47,223.03,Net Banking,New
+ORD00005,2025-06-10,Electronics,Laptops,Laptop B,West,Ahmedabad,3,39700,10,107190.00,68335.95,38854.05,Debit Card,Loyalty
+ORD00006,2025-03-09,Fashion,Men's Clothing,Jeans,North,Lucknow,2,3280,20,5248.00,3801.03,1446.97,Credit Card,New
+ORD00007,2025-05-19,Sports,Sportswear,Track Pants,West,Mumbai,1,2960,20,2368.00,1368.48,999.52,Cash on Delivery,Returning
+ORD00008,2025-08-30,Fashion,Footwear,Running Shoes,East,Patna,1,3480,0,3480.00,2463.22,1016.78,Debit Card,Loyalty
+ORD00009,2025-08-15,Fashion,Men's Clothing,Jeans,East,Kolkata,4,2070,10,7452.00,4645.00,2807.00,Cash on Delivery,New
+ORD00010,2025-07-06,Sports,Outdoor,Water Bottle,North,Jaipur,3,840,20,2016.00,1521.36,494.64,UPI,Returning
+ORD00011,2025-06-07,Sports,Fitness,Dumbbells,East,Bhubaneswar,2,370,0,740.00,413.00,327.00,Cash on Delivery,New
+ORD00012,2025-04-06,Home & Kitchen,Kitchenware,Mixer Grinder,North,Delhi,4,1550,5,5890.00,3771.43,2118.57,Cash on Delivery,Returning
+ORD00013,2025-12-15,Fashion,Women's Clothing,Handbag,South,Bengaluru,2,2350,5,4465.00,2216.39,2248.61,Cash on Delivery,Returning
+ORD00014,2025-11-29,Beauty,Skincare,Face Wash,West,Mumbai,1,1240,10,1116.00,555.05,560.95,Net Banking,New
+ORD00015,2025-07-20,Beauty,Skincare,Face Wash,South,Hyderabad,1,1480,15,1258.00,655.99,602.01,Cash on Delivery,New
+ORD00016,2025-04-24,Beauty,Personal Care,Body Lotion,North,Delhi,2,1460,10,2628.00,1326.23,1301.77,Net Banking,Loyalty
+ORD00017,2025-09-12,Home & Kitchen,Furniture,Study Table,East,Patna,1,2460,20,1968.00,1151.52,816.48,Net Banking,New
+ORD00018,2025-02-07,Sports,Fitness,Yoga Mat,East,Patna,2,3550,5,6745.00,3485.94,3259.06,Debit Card,Returning
+ORD00019,2025-06-28,Fashion,Footwear,Running Shoes,West,Pune,4,550,10,1980.00,1320.91,659.09,UPI,Returning
+ORD00020,2025-03-27,Electronics,Accessories,Power Bank,South,Chennai,4,27020,10,97272.00,57735.34,39536.66,Debit Card,Loyalty
+ORD00021,2025-08-27,Beauty,Personal Care,Body Lotion,South,Chennai,1,1660,0,1660.00,920.43,739.57,Net Banking,New
+ORD00022,2025-01-09,Fashion,Men's Clothing,Casual Shirt,South,Hyderabad,3,2650,0,7950.00,4046.63,3903.37,Cash on Delivery,Returning
+ORD00023,2025-02-25,Electronics,Laptops,Laptop B,East,Bhubaneswar,3,28690,5,81766.50,42588.03,39178.47,Cash on Delivery,New
+ORD00024,2025-10-12,Sports,Outdoor,Water Bottle,West,Pune,1,1550,15,1317.50,634.03,683.47,Net Banking,Loyalty
+ORD00025,2025-05-11,Fashion,Footwear,Sneakers,South,Chennai,2,2960,20,4736.00,3153.99,1582.01,Cash on Delivery,New
+ORD00026,2025-01-06,Fashion,Women's Clothing,Handbag,West,Mumbai,1,2440,15,2074.00,1164.47,909.53,Credit Card,New
+ORD00027,2025-10-06,Fashion,Men's Clothing,Jacket,South,Bengaluru,1,3320,0,3320.00,1709.58,1610.42,UPI,Loyalty
+ORD00028,2025-03-11,Sports,Sportswear,Sports T-shirt,South,Bengaluru,1,2970,10,2673.00,1613.25,1059.75,UPI,Loyalty
+ORD00029,2025-04-10,Electronics,Accessories,Smartwatch,South,Bengaluru,2,20610,20,32976.00,26303.90,6672.10,Debit Card,New
+ORD00030,2025-01-09,Beauty,Personal Care,Body Lotion,North,Lucknow,4,2080,5,7904.00,3898.82,4005.18,Debit Card,Loyalty
+ORD00031,2025-01-23,Electronics,Accessories,Wireless Earbuds,East,Bhubaneswar,4,10050,20,32160.00,22133.64,10026.36,UPI,Returning
+ORD00032,2025-05-25,Fashion,Men's Clothing,Casual Shirt,North,Lucknow,4,2170,20,6944.00,4429.10,2514.90,Cash on Delivery,New
+ORD00033,2025-12-21,Fashion,Men's Clothing,Jacket,West,Pune,2,1620,15,2754.00,2049.63,704.37,Net Banking,Returning
+ORD00034,2025-10-08,Sports,Outdoor,Backpack,South,Chennai,4,4320,10,15552.00,12365.38,3186.62,Debit Card,New
+ORD00035,2025-07-01,Fashion,Men's Clothing,Jeans,South,Bengaluru,4,2550,20,8160.00,5436.05,2723.95,Credit Card,New
+ORD00036,2025-03-17,Fashion,Men's Clothing,Casual Shirt,North,Delhi,3,3200,10,8640.00,6592.82,2047.18,Debit Card,New
+ORD00037,2025-04-28,Home & Kitchen,Furniture,Office Chair,East,Patna,4,9550,0,38200.00,19744.50,18455.50,Credit Card,Loyalty
+ORD00038,2025-12-09,Beauty,Makeup,Mascara,North,Lucknow,2,2140,15,3638.00,2507.18,1130.82,Credit Card,Returning
+ORD00039,2025-05-30,Home & Kitchen,Furniture,Office Chair,South,Chennai,1,2910,10,2619.00,1573.39,1045.61,Net Banking,Returning
+ORD00040,2025-06-30,Beauty,Makeup,Mascara,West,Ahmedabad,1,590,0,590.00,401.04,188.96,UPI,Loyalty
+ORD00041,2025-09-04,Sports,Outdoor,Backpack,West,Ahmedabad,3,2530,20,6072.00,3906.38,2165.62,Credit Card,Returning
+ORD00042,2025-05-22,Beauty,Personal Care,Trimmer,South,Hyderabad,2,1350,5,2565.00,1716.63,848.37,Credit Card,New
+ORD00043,2025-03-19,Fashion,Women's Clothing,Handbag,North,Jaipur,3,1960,0,5880.00,3001.87,2878.13,UPI,Returning
+ORD00044,2025-05-20,Sports,Sportswear,Training Shorts,West,Ahmedabad,3,2420,0,7260.00,3992.15,3267.85,UPI,Returning
+ORD00045,2025-01-25,Fashion,Footwear,Sandals,South,Hyderabad,3,1790,15,4564.50,2501.27,2063.23,Cash on Delivery,Loyalty
+ORD00046,2025-04-22,Sports,Sportswear,Track Pants,West,Pune,4,710,5,2698.00,1512.80,1185.20,Debit Card,Returning
+ORD00047,2025-08-06,Sports,Sportswear,Training Shorts,South,Hyderabad,2,3650,15,6205.00,3602.48,2602.52,UPI,Returning
+ORD00048,2025-06-07,Sports,Fitness,Resistance Bands,West,Pune,1,3320,10,2988.00,1963.64,1024.36,Debit Card,New
+ORD00049,2025-05-18,Sports,Outdoor,Water Bottle,North,Lucknow,3,1970,5,5614.50,4332.62,1281.88,Cash on Delivery,Returning
+ORD00050,2025-06-03,Electronics,Accessories,Wireless Earbuds,East,Kolkata,4,24580,15,83572.00,65223.43,18348.57,Net Banking,Loyalty
+ORD00051,2025-09-10,Sports,Fitness,Resistance Bands,South,Hyderabad,4,4010,5,15238.00,7658.62,7579.38,UPI,New
+ORD00052,2025-10-30,Sports,Sportswear,Track Pants,East,Kolkata,4,4960,15,16864.00,12593.80,4270.20,Debit Card,Loyalty
+ORD00053,2025-07-19,Fashion,Women's Clothing,Kurti,West,Pune,2,2960,10,5328.00,3793.02,1534.98,Credit Card,Loyalty
+ORD00054,2025-03-07,Electronics,Accessories,Smartwatch,South,Bengaluru,3,44470,5,126739.50,90863.65,35875.85,Cash on Delivery,Loyalty
+ORD00055,2025-04-14,Sports,Sportswear,Sports T-shirt,North,Jaipur,3,4820,15,12291.00,9031.79,3259.21,Debit Card,Returning
+ORD00056,2025-07-31,Fashion,Footwear,Running Shoes,South,Bengaluru,4,1900,10,6840.00,4415.01,2424.99,Net Banking,Loyalty
+ORD00057,2025-09-29,Electronics,Mobiles,Smartphone C,North,Delhi,2,2500,10,4500.00,2351.95,2148.05,UPI,New
+ORD00058,2025-12-06,Beauty,Personal Care,Hair Dryer,South,Hyderabad,3,2120,20,5088.00,3206.47,1881.53,UPI,Loyalty
+ORD00059,2025-12-25,Sports,Fitness,Dumbbells,East,Kolkata,1,1080,20,864.00,485.62,378.38,Net Banking,Returning
+ORD00060,2025-09-05,Sports,Sportswear,Training Shorts,West,Ahmedabad,4,1670,15,5678.00,3188.42,2489.58,Debit Card,Returning
+ORD00061,2025-07-25,Fashion,Men's Clothing,Casual Shirt,West,Mumbai,3,460,20,1104.00,855.08,248.92,Debit Card,Returning
+ORD00062,2025-02-16,Beauty,Skincare,Face Wash,West,Pune,1,1950,0,1950.00,1310.12,639.88,Debit Card,New
+ORD00063,2025-05-30,Sports,Sportswear,Track Pants,West,Mumbai,1,2360,10,2124.00,1350.16,773.84,Credit Card,Loyalty
+ORD00064,2025-04-28,Home & Kitchen,Kitchenware,Storage Set,East,Kolkata,4,2590,5,9842.00,7331.06,2510.94,Credit Card,New
+ORD00065,2025-03-18,Beauty,Personal Care,Hair Dryer,South,Chennai,1,680,10,612.00,314.97,297.03,Net Banking,Returning
+ORD00066,2025-06-30,Fashion,Women's Clothing,Handbag,East,Bhubaneswar,2,1930,10,3474.00,1893.49,1580.51,Cash on Delivery,New
+ORD00067,2025-05-26,Sports,Fitness,Dumbbells,South,Hyderabad,1,2330,5,2213.50,1579.48,634.02,Debit Card,New
+ORD00068,2025-01-27,Sports,Outdoor,Camping Tent,East,Patna,1,470,20,376.00,190.60,185.40,Net Banking,New
+ORD00069,2025-09-08,Fashion,Footwear,Sandals,East,Bhubaneswar,3,2990,0,8970.00,6877.78,2092.22,Net Banking,New
+ORD00070,2025-03-28,Fashion,Men's Clothing,Jacket,North,Delhi,2,1520,5,2888.00,2207.88,680.12,UPI,Loyalty
+ORD00071,2025-03-02,Sports,Sportswear,Training Shorts,South,Bengaluru,1,4020,5,3819.00,2292.33,1526.67,Credit Card,Returning
+ORD00072,2025-01-23,Sports,Outdoor,Camping Tent,East,Bhubaneswar,1,1110,0,1110.00,844.34,265.66,UPI,New
+ORD00073,2025-12-23,Beauty,Skincare,Sunscreen,East,Patna,3,870,10,2349.00,1576.38,772.62,UPI,New
+ORD00074,2025-03-17,Beauty,Makeup,Foundation,West,Mumbai,2,710,5,1349.00,966.56,382.44,Net Banking,New
+ORD00075,2025-07-08,Electronics,Laptops,Laptop A,East,Kolkata,4,28280,20,90496.00,69387.74,21108.26,Cash on Delivery,Loyalty
+ORD00076,2025-03-03,Sports,Outdoor,Water Bottle,West,Ahmedabad,4,4410,20,14112.00,6783.52,7328.48,Cash on Delivery,Returning
+ORD00077,2025-03-31,Electronics,Mobiles,Smartphone C,West,Pune,4,35480,10,127728.00,84873.13,42854.87,Net Banking,Returning
+ORD00078,2025-02-09,Electronics,Mobiles,Smartphone C,East,Patna,4,24400,20,78080.00,43638.51,34441.49,UPI,Loyalty
+ORD00079,2025-01-07,Sports,Outdoor,Water Bottle,North,Lucknow,2,4550,5,8645.00,6316.89,2328.11,Credit Card,New
+ORD00080,2025-03-20,Electronics,Mobiles,Smartphone B,South,Bengaluru,2,36570,20,58512.00,30608.69,27903.31,Cash on Delivery,Returning
+ORD00081,2025-01-04,Sports,Outdoor,Backpack,North,Jaipur,4,2410,15,8194.00,4427.55,3766.45,UPI,New
+ORD00082,2025-09-03,Sports,Sportswear,Sports T-shirt,North,Lucknow,1,3820,10,3438.00,1929.03,1508.97,Debit Card,Returning
+ORD00083,2025-03-10,Home & Kitchen,Furniture,Office Chair,East,Bhubaneswar,4,11460,0,45840.00,29166.39,16673.61,Credit Card,New
+ORD00084,2025-02-23,Electronics,Laptops,Laptop B,West,Ahmedabad,3,20020,5,57057.00,41402.69,15654.31,Debit Card,Returning
+ORD00085,2025-05-05,Beauty,Skincare,Face Wash,North,Jaipur,2,380,10,684.00,484.69,199.31,Cash on Delivery,Returning
+ORD00086,2025-11-09,Home & Kitchen,Furniture,Study Table,East,Bhubaneswar,1,11010,15,9358.50,7150.45,2208.05,Credit Card,Loyalty
+ORD00087,2025-09-09,Sports,Fitness,Yoga Mat,East,Kolkata,3,4290,10,11583.00,6882.46,4700.54,Cash on Delivery,New
+ORD00088,2025-03-21,Beauty,Skincare,Face Wash,North,Delhi,3,1130,10,3051.00,1609.41,1441.59,Net Banking,Returning
+ORD00089,2025-01-16,Fashion,Women's Clothing,Handbag,West,Ahmedabad,1,1650,10,1485.00,855.09,629.91,Debit Card,Returning
+ORD00090,2025-01-08,Sports,Outdoor,Camping Tent,North,Delhi,4,500,0,2000.00,1280.67,719.33,Debit Card,Returning
+ORD00091,2025-07-08,Fashion,Footwear,Sneakers,West,Pune,4,3060,5,11628.00,7694.96,3933.04,UPI,New
+ORD00092,2025-03-11,Home & Kitchen,Kitchenware,Cookware Set,East,Kolkata,1,3470,0,3470.00,1906.86,1563.14,Cash on Delivery,Loyalty
+ORD00093,2025-11-03,Beauty,Makeup,Mascara,North,Jaipur,2,1440,0,2880.00,2203.32,676.68,Net Banking,New
+ORD00094,2025-02-12,Home & Kitchen,Kitchenware,Storage Set,North,Delhi,4,6230,0,24920.00,16796.50,8123.50,Net Banking,Loyalty
+ORD00095,2025-03-06,Electronics,Mobiles,Smartphone A,South,Bengaluru,4,40580,0,162320.00,81623.19,80696.81,Net Banking,Returning
+ORD00096,2025-07-08,Fashion,Women's Clothing,Kurti,East,Bhubaneswar,1,1560,20,1248.00,816.31,431.69,Credit Card,Returning
+ORD00097,2025-07-27,Sports,Fitness,Resistance Bands,East,Kolkata,2,3650,5,6935.00,3716.62,3218.38,Cash on Delivery,New
+ORD00098,2025-11-20,Fashion,Women's Clothing,Handbag,West,Mumbai,1,2130,15,1810.50,1341.15,469.35,Net Banking,New
+ORD00099,2025-11-19,Electronics,Laptops,Laptop A,South,Chennai,4,43230,15,146982.00,95227.72,51754.28,Cash on Delivery,New
+ORD00100,2025-07-07,Beauty,Skincare,Face Wash,North,Lucknow,1,1950,20,1560.00,881.61,678.39,UPI,New
+ORD00101,2025-05-15,Fashion,Footwear,Sneakers,South,Chennai,2,460,15,782.00,504.13,277.87,Credit Card,New
+ORD00102,2025-01-13,Beauty,Personal Care,Trimmer,East,Kolkata,3,1660,20,3984.00,2899.53,1084.47,UPI,Loyalty
+ORD00103,2025-09-28,Home & Kitchen,Home Decor,Lamp,East,Patna,3,6710,0,20130.00,11148.98,8981.02,UPI,Returning
+ORD00104,2025-07-29,Sports,Fitness,Dumbbells,West,Ahmedabad,4,4180,10,15048.00,7345.85,7702.15,Debit Card,New
+ORD00105,2025-11-09,Home & Kitchen,Home Decor,Cushion Set,South,Chennai,3,7240,20,17376.00,13276.08,4099.92,Debit Card,New
+ORD00106,2025-06-06,Sports,Sportswear,Sports T-shirt,West,Ahmedabad,2,1450,5,2755.00,1415.77,1339.23,Net Banking,New
+ORD00107,2025-12-06,Beauty,Makeup,Foundation,West,Ahmedabad,3,430,15,1096.50,552.95,543.55,Net Banking,New
+ORD00108,2025-05-03,Home & Kitchen,Furniture,Office Chair,East,Patna,3,8980,15,22899.00,17637.61,5261.39,Cash on Delivery,New
+ORD00109,2025-04-29,Sports,Sportswear,Sports T-shirt,West,Pune,4,3250,15,11050.00,8214.46,2835.54,Debit Card,New
+ORD00110,2025-04-11,Fashion,Women's Clothing,Kurti,East,Patna,3,1900,10,5130.00,3023.67,2106.33,Credit Card,New
+ORD00111,2025-11-26,Electronics,Mobiles,Smartphone C,East,Kolkata,2,21040,10,37872.00,23833.66,14038.34,UPI,Loyalty
+ORD00112,2025-11-15,Fashion,Women's Clothing,Kurti,North,Lucknow,3,3470,0,10410.00,6245.83,4164.17,Credit Card,Returning
+ORD00113,2025-12-06,Electronics,Mobiles,Smartphone B,North,Delhi,1,42910,20,34328.00,20205.16,14122.84,UPI,Loyalty
+ORD00114,2025-04-27,Home & Kitchen,Home Decor,Cushion Set,East,Patna,3,5570,10,15039.00,11373.25,3665.75,Debit Card,New
+ORD00115,2025-07-25,Home & Kitchen,Home Decor,Wall Art,West,Mumbai,3,3820,15,9741.00,5509.69,4231.31,Credit Card,Returning
+ORD00116,2025-11-22,Sports,Outdoor,Backpack,North,Jaipur,2,1620,5,3078.00,1685.51,1392.49,Debit Card,New
+ORD00117,2025-11-15,Beauty,Skincare,Face Wash,South,Chennai,3,1110,20,2664.00,2030.25,633.75,Debit Card,New
+ORD00118,2025-01-07,Sports,Sportswear,Training Shorts,South,Chennai,1,900,20,720.00,538.48,181.52,Net Banking,New
+ORD00119,2025-06-15,Sports,Fitness,Yoga Mat,West,Ahmedabad,3,2790,5,7951.50,5696.60,2254.90,Debit Card,Loyalty
+ORD00120,2025-11-28,Home & Kitchen,Home Decor,Lamp,East,Kolkata,2,750,0,1500.00,937.25,562.75,Debit Card,Loyalty
+ORD00121,2025-08-03,Sports,Fitness,Dumbbells,North,Lucknow,3,2370,5,6754.50,3802.47,2952.03,UPI,New
+ORD00122,2025-09-28,Home & Kitchen,Furniture,Bookshelf,West,Pune,2,11900,10,21420.00,11338.89,10081.11,UPI,Loyalty
+ORD00123,2025-12-15,Sports,Outdoor,Backpack,North,Delhi,2,4020,10,7236.00,4569.69,2666.31,Credit Card,Loyalty
+ORD00124,2025-06-09,Electronics,Laptops,Laptop A,East,Kolkata,1,38650,20,30920.00,18088.23,12831.77,Net Banking,New
+ORD00125,2025-12-07,Beauty,Skincare,Face Wash,North,Jaipur,2,640,20,1024.00,682.72,341.28,Debit Card,Returning
+ORD00126,2025-12-15,Electronics,Laptops,Laptop A,North,Delhi,3,20160,15,51408.00,30703.85,20704.15,UPI,Returning
+ORD00127,2025-06-14,Electronics,Accessories,Power Bank,West,Ahmedabad,2,38180,20,61088.00,35876.33,25211.67,Net Banking,Loyalty
+ORD00128,2025-03-10,Home & Kitchen,Kitchenware,Mixer Grinder,East,Patna,4,680,15,2312.00,1255.37,1056.63,Cash on Delivery,Returning
+ORD00129,2025-05-21,Home & Kitchen,Home Decor,Lamp,West,Ahmedabad,3,4620,5,13167.00,7183.04,5983.96,Debit Card,New
+ORD00130,2025-05-27,Fashion,Footwear,Running Shoes,South,Bengaluru,3,900,0,2700.00,1835.31,864.69,Net Banking,Returning
+ORD00131,2025-07-18,Beauty,Skincare,Moisturizer,West,Pune,1,310,15,263.50,159.85,103.65,Cash on Delivery,Loyalty
+ORD00132,2025-03-30,Beauty,Personal Care,Trimmer,South,Hyderabad,3,1820,5,5187.00,3294.86,1892.14,Debit Card,Loyalty
+ORD00133,2025-03-17,Fashion,Footwear,Running Shoes,West,Pune,2,1420,15,2414.00,1661.11,752.89,Credit Card,New
+ORD00134,2025-04-20,Home & Kitchen,Home Decor,Cushion Set,North,Jaipur,2,8270,15,14059.00,9511.45,4547.55,Cash on Delivery,Returning
+ORD00135,2025-03-20,Home & Kitchen,Home Decor,Lamp,East,Kolkata,3,8610,10,23247.00,17646.38,5600.62,Debit Card,Returning
+ORD00136,2025-03-30,Fashion,Footwear,Running Shoes,West,Mumbai,3,480,10,1296.00,880.90,415.10,Cash on Delivery,Returning
+ORD00137,2025-08-26,Beauty,Skincare,Sunscreen,South,Hyderabad,1,1730,0,1730.00,1141.33,588.67,Net Banking,Loyalty
+ORD00138,2025-07-08,Fashion,Footwear,Running Shoes,North,Jaipur,3,2520,5,7182.00,4588.76,2593.24,Debit Card,New
+ORD00139,2025-01-14,Electronics,Mobiles,Smartphone B,West,Pune,4,30340,5,115292.00,57720.23,57571.77,Debit Card,Returning
+ORD00140,2025-08-04,Fashion,Women's Clothing,Handbag,South,Chennai,1,1660,20,1328.00,1057.11,270.89,Credit Card,Loyalty
+ORD00141,2025-02-22,Home & Kitchen,Kitchenware,Mixer Grinder,South,Hyderabad,3,11560,0,34680.00,23658.84,11021.16,Credit Card,Returning
+ORD00142,2025-10-10,Beauty,Skincare,Sunscreen,North,Lucknow,4,1330,20,4256.00,3190.94,1065.06,Credit Card,Returning
+ORD00143,2025-05-03,Home & Kitchen,Home Decor,Cushion Set,North,Lucknow,2,7440,10,13392.00,7686.27,5705.73,UPI,Loyalty
+ORD00144,2025-08-13,Fashion,Women's Clothing,Handbag,East,Kolkata,1,580,5,551.00,410.65,140.35,Net Banking,Returning
+ORD00145,2025-06-23,Sports,Fitness,Dumbbells,North,Jaipur,1,2040,20,1632.00,1067.22,564.78,Debit Card,New
+ORD00146,2025-10-27,Sports,Fitness,Dumbbells,West,Pune,4,3780,0,15120.00,10031.03,5088.97,Net Banking,Loyalty
+ORD00147,2025-05-27,Beauty,Makeup,Mascara,East,Kolkata,4,1290,10,4644.00,3474.46,1169.54,Cash on Delivery,New
+ORD00148,2025-10-12,Beauty,Skincare,Face Wash,East,Kolkata,2,1990,10,3582.00,1970.71,1611.29,Cash on Delivery,Loyalty
+ORD00149,2025-12-22,Home & Kitchen,Furniture,Bookshelf,East,Bhubaneswar,3,11240,15,28662.00,22066.35,6595.65,Credit Card,Loyalty
+ORD00150,2025-08-16,Sports,Outdoor,Camping Tent,South,Chennai,4,1380,5,5244.00,4016.51,1227.49,Net Banking,Loyalty
+ORD00151,2025-08-31,Home & Kitchen,Home Decor,Wall Art,South,Bengaluru,2,3230,20,5168.00,3922.65,1245.35,Net Banking,Returning
+ORD00152,2025-11-10,Beauty,Skincare,Moisturizer,South,Hyderabad,3,390,10,1053.00,837.09,215.91,Debit Card,Returning
+ORD00153,2025-09-18,Beauty,Skincare,Sunscreen,West,Mumbai,4,1450,10,5220.00,2826.93,2393.07,Credit Card,New
+ORD00154,2025-07-24,Electronics,Accessories,Power Bank,West,Mumbai,1,43060,0,43060.00,23888.64,19171.36,Credit Card,Loyalty
+ORD00155,2025-11-16,Fashion,Women's Clothing,Dress,North,Lucknow,2,2540,10,4572.00,2783.64,1788.36,Credit Card,Returning
+ORD00156,2025-02-16,Beauty,Personal Care,Trimmer,North,Lucknow,1,1110,10,999.00,684.77,314.23,Credit Card,Loyalty
+ORD00157,2025-09-08,Home & Kitchen,Home Decor,Lamp,South,Chennai,4,9520,5,36176.00,25216.31,10959.69,UPI,Returning
+ORD00158,2025-08-09,Beauty,Skincare,Sunscreen,South,Hyderabad,1,820,10,738.00,397.84,340.16,Debit Card,New
+ORD00159,2025-04-26,Sports,Fitness,Yoga Mat,South,Hyderabad,3,2720,0,8160.00,4459.24,3700.76,Credit Card,Returning
+ORD00160,2025-07-21,Sports,Fitness,Yoga Mat,East,Bhubaneswar,1,4880,10,4392.00,2587.08,1804.92,Cash on Delivery,New
+ORD00161,2025-12-29,Sports,Sportswear,Training Shorts,North,Jaipur,3,3410,0,10230.00,6148.11,4081.89,Cash on Delivery,New
+ORD00162,2025-07-04,Sports,Outdoor,Backpack,East,Bhubaneswar,3,2340,20,5616.00,3479.06,2136.94,Debit Card,Returning
+ORD00163,2025-12-17,Fashion,Footwear,Running Shoes,South,Chennai,2,1600,15,2720.00,1978.38,741.62,Cash on Delivery,Returning
+ORD00164,2025-12-20,Fashion,Women's Clothing,Handbag,East,Patna,2,1010,10,1818.00,1335.60,482.40,Debit Card,Loyalty
+ORD00165,2025-01-13,Home & Kitchen,Home Decor,Cushion Set,South,Chennai,3,9180,20,22032.00,17506.49,4525.51,Net Banking,Loyalty
+ORD00166,2025-12-27,Electronics,Laptops,Laptop A,North,Lucknow,2,37680,5,71592.00,50704.12,20887.88,Cash on Delivery,Returning
+ORD00167,2025-09-06,Sports,Outdoor,Camping Tent,East,Patna,2,2800,5,5320.00,2944.30,2375.70,Cash on Delivery,New
+ORD00168,2025-04-13,Electronics,Accessories,Power Bank,North,Lucknow,4,29040,10,104544.00,57791.25,46752.75,Cash on Delivery,New
+ORD00169,2025-09-12,Beauty,Personal Care,Trimmer,East,Bhubaneswar,3,890,20,2136.00,1571.30,564.70,Cash on Delivery,New
+ORD00170,2025-12-06,Sports,Fitness,Resistance Bands,South,Chennai,1,3580,5,3401.00,2411.65,989.35,Debit Card,Returning
+ORD00171,2025-06-04,Beauty,Skincare,Face Wash,North,Delhi,4,410,10,1476.00,846.21,629.79,UPI,Loyalty
+ORD00172,2025-08-24,Electronics,Laptops,Laptop B,East,Patna,4,12170,10,43812.00,25215.01,18596.99,Cash on Delivery,Loyalty
+ORD00173,2025-07-16,Beauty,Makeup,Foundation,East,Kolkata,4,1790,15,6086.00,4250.62,1835.38,UPI,Returning
+ORD00174,2025-07-25,Fashion,Footwear,Running Shoes,South,Chennai,4,1510,5,5738.00,2854.22,2883.78,Net Banking,New
+ORD00175,2025-05-28,Fashion,Men's Clothing,Casual Shirt,West,Mumbai,3,2250,5,6412.50,3476.02,2936.48,UPI,Loyalty
+ORD00176,2025-08-26,Electronics,Mobiles,Smartphone A,West,Mumbai,3,39450,0,118350.00,58758.85,59591.15,Credit Card,Loyalty
+ORD00177,2025-12-24,Beauty,Skincare,Sunscreen,North,Jaipur,3,590,10,1593.00,1264.65,328.35,Debit Card,Loyalty
+ORD00178,2025-08-21,Fashion,Women's Clothing,Dress,South,Chennai,4,2730,0,10920.00,5898.13,5021.87,Cash on Delivery,Returning
+ORD00179,2025-04-18,Sports,Sportswear,Training Shorts,West,Pune,2,2370,10,4266.00,2906.81,1359.19,UPI,Returning
+ORD00180,2025-07-10,Beauty,Skincare,Sunscreen,North,Lucknow,1,1510,15,1283.50,963.72,319.78,Debit Card,Returning
+ORD00181,2025-06-27,Beauty,Makeup,Mascara,East,Bhubaneswar,3,1300,15,3315.00,2086.59,1228.41,Net Banking,Returning
+ORD00182,2025-08-20,Electronics,Mobiles,Smartphone C,East,Kolkata,1,37880,15,32198.00,19179.17,13018.83,Net Banking,Returning
+ORD00183,2025-05-28,Beauty,Skincare,Sunscreen,West,Mumbai,2,690,20,1104.00,772.26,331.74,Net Banking,Loyalty
+ORD00184,2025-04-14,Fashion,Women's Clothing,Kurti,West,Mumbai,3,1820,20,4368.00,2513.29,1854.71,Debit Card,New
+ORD00185,2025-10-05,Sports,Outdoor,Backpack,East,Kolkata,3,2420,0,7260.00,4131.89,3128.11,Cash on Delivery,New
+ORD00186,2025-12-08,Fashion,Women's Clothing,Kurti,West,Ahmedabad,1,530,0,530.00,346.66,183.34,Net Banking,New
+ORD00187,2025-11-15,Home & Kitchen,Kitchenware,Storage Set,West,Mumbai,2,4030,10,7254.00,5304.35,1949.65,Debit Card,New
+ORD00188,2025-12-22,Beauty,Makeup,Lipstick,East,Patna,3,1000,0,3000.00,1645.21,1354.79,Credit Card,Returning
+ORD00189,2025-12-06,Sports,Fitness,Dumbbells,South,Hyderabad,3,2010,5,5728.50,4316.61,1411.89,Net Banking,Returning
+ORD00190,2025-01-09,Electronics,Mobiles,Smartphone C,South,Hyderabad,4,31720,20,101504.00,60595.62,40908.38,Cash on Delivery,Loyalty
+ORD00191,2025-11-10,Beauty,Personal Care,Body Lotion,South,Chennai,2,520,15,884.00,599.28,284.72,Debit Card,Returning
+ORD00192,2025-10-25,Fashion,Men's Clothing,Casual Shirt,West,Mumbai,3,760,5,2166.00,1407.42,758.58,Cash on Delivery,Loyalty
+ORD00193,2025-09-23,Fashion,Men's Clothing,Jeans,East,Bhubaneswar,2,700,20,1120.00,850.96,269.04,Cash on Delivery,New
+ORD00194,2025-08-27,Beauty,Skincare,Face Wash,South,Bengaluru,3,1170,10,3159.00,1571.62,1587.38,UPI,Loyalty
+ORD00195,2025-09-22,Home & Kitchen,Home Decor,Wall Art,East,Patna,2,9320,10,16776.00,8513.53,8262.47,Debit Card,New
+ORD00196,2025-05-27,Beauty,Personal Care,Body Lotion,North,Delhi,2,1050,15,1785.00,1001.30,783.70,UPI,Loyalty
+ORD00197,2025-09-09,Sports,Sportswear,Training Shorts,North,Delhi,4,1700,5,6460.00,3498.77,2961.23,Cash on Delivery,New
+ORD00198,2025-01-23,Fashion,Footwear,Sneakers,East,Patna,4,2920,0,11680.00,7012.56,4667.44,Credit Card,New
+ORD00199,2025-03-21,Electronics,Mobiles,Smartphone C,North,Delhi,1,12010,15,10208.50,5659.85,4548.65,Debit Card,Loyalty
+ORD00200,2025-11-24,Electronics,Mobiles,Smartphone B,East,Bhubaneswar,3,24000,15,61200.00,37021.81,24178.19,Credit Card,Returning
+ORD00201,2025-04-30,Beauty,Personal Care,Hair Dryer,West,Pune,1,1780,5,1691.00,1233.16,457.84,Credit Card,New
+ORD00202,2025-02-18,Sports,Outdoor,Camping Tent,South,Hyderabad,1,2150,20,1720.00,1138.49,581.51,UPI,New
+ORD00203,2025-09-04,Fashion,Women's Clothing,Kurti,South,Bengaluru,3,660,15,1683.00,908.47,774.53,Credit Card,New
+ORD00204,2025-03-18,Beauty,Makeup,Foundation,South,Hyderabad,2,1480,5,2812.00,2154.77,657.23,UPI,Returning
+ORD00205,2025-05-05,Beauty,Personal Care,Hair Dryer,East,Bhubaneswar,4,450,0,1800.00,1241.20,558.80,Net Banking,Loyalty
+ORD00206,2025-08-08,Electronics,Laptops,Laptop A,South,Chennai,3,23720,10,64044.00,36500.32,27543.68,Credit Card,Loyalty
+ORD00207,2025-03-12,Beauty,Skincare,Face Wash,North,Lucknow,2,1560,5,2964.00,1515.18,1448.82,Debit Card,New
+ORD00208,2025-03-12,Electronics,Accessories,Wireless Earbuds,South,Bengaluru,4,14620,5,55556.00,37284.63,18271.37,Credit Card,New
+ORD00209,2025-10-12,Sports,Outdoor,Backpack,North,Delhi,1,4390,15,3731.50,2783.37,948.13,Credit Card,Loyalty
+ORD00210,2025-03-27,Home & Kitchen,Furniture,Bookshelf,East,Kolkata,3,7410,15,18895.50,12165.53,6729.97,Cash on Delivery,Loyalty
+ORD00211,2025-10-28,Home & Kitchen,Home Decor,Lamp,South,Bengaluru,2,8890,20,14224.00,7151.96,7072.04,UPI,Loyalty
+ORD00212,2025-10-29,Fashion,Footwear,Sandals,South,Bengaluru,4,3220,10,11592.00,6110.67,5481.33,Credit Card,Returning
+ORD00213,2025-03-30,Fashion,Women's Clothing,Handbag,North,Lucknow,2,1190,15,2023.00,1129.40,893.60,Credit Card,Loyalty
+ORD00214,2025-01-05,Electronics,Accessories,Power Bank,South,Hyderabad,3,26820,0,80460.00,52669.63,27790.37,Credit Card,Loyalty
+ORD00215,2025-10-05,Home & Kitchen,Kitchenware,Mixer Grinder,North,Lucknow,2,8990,10,16182.00,8339.74,7842.26,Net Banking,Loyalty
+ORD00216,2025-05-24,Beauty,Personal Care,Trimmer,West,Pune,4,360,15,1224.00,959.14,264.86,Credit Card,Returning
+ORD00217,2025-01-24,Sports,Outdoor,Water Bottle,North,Jaipur,4,2260,20,7232.00,5085.35,2146.65,Debit Card,New
+ORD00218,2025-04-30,Home & Kitchen,Kitchenware,Mixer Grinder,South,Bengaluru,3,4750,20,11400.00,8718.52,2681.48,Net Banking,New
+ORD00219,2025-07-12,Electronics,Accessories,Power Bank,North,Lucknow,1,17830,20,14264.00,7077.54,7186.46,Debit Card,New
+ORD00220,2025-09-09,Beauty,Personal Care,Hair Dryer,South,Chennai,4,340,0,1360.00,695.41,664.59,UPI,Loyalty
+ORD00221,2025-07-03,Electronics,Accessories,Wireless Earbuds,West,Pune,1,40930,20,32744.00,24023.53,8720.47,Credit Card,Returning
+ORD00222,2025-03-04,Beauty,Personal Care,Hair Dryer,North,Delhi,2,760,15,1292.00,708.61,583.39,Net Banking,Returning
+ORD00223,2025-03-02,Sports,Sportswear,Training Shorts,South,Bengaluru,2,4880,0,9760.00,6237.64,3522.36,Credit Card,New
+ORD00224,2025-03-11,Home & Kitchen,Furniture,Study Table,North,Lucknow,2,4030,5,7657.00,4461.64,3195.36,Net Banking,Returning
+ORD00225,2025-12-05,Home & Kitchen,Kitchenware,Cookware Set,West,Mumbai,3,2490,5,7096.50,5389.32,1707.18,Cash on Delivery,Loyalty
+ORD00226,2025-04-24,Home & Kitchen,Kitchenware,Mixer Grinder,East,Kolkata,4,5180,15,17612.00,10061.52,7550.48,Cash on Delivery,Returning
+ORD00227,2025-06-01,Electronics,Mobiles,Smartphone B,West,Pune,1,41220,20,32976.00,23893.03,9082.97,Net Banking,Loyalty
+ORD00228,2025-04-04,Home & Kitchen,Kitchenware,Cookware Set,West,Ahmedabad,1,9860,10,8874.00,6847.31,2026.69,Debit Card,Returning
+ORD00229,2025-01-02,Electronics,Mobiles,Smartphone C,South,Chennai,1,41900,15,35615.00,28016.48,7598.52,Cash on Delivery,Loyalty
+ORD00230,2025-06-25,Home & Kitchen,Home Decor,Lamp,North,Delhi,2,3170,20,5072.00,3907.97,1164.03,Credit Card,Loyalty
+ORD00231,2025-12-01,Electronics,Accessories,Power Bank,North,Lucknow,1,5910,0,5910.00,4370.66,1539.34,Credit Card,Returning
+ORD00232,2025-04-20,Sports,Outdoor,Camping Tent,West,Ahmedabad,3,2900,5,8265.00,5732.75,2532.25,UPI,New
+ORD00233,2025-11-19,Fashion,Women's Clothing,Dress,East,Kolkata,3,2350,0,7050.00,4921.53,2128.47,Net Banking,New
+ORD00234,2025-08-01,Fashion,Women's Clothing,Handbag,West,Ahmedabad,2,3120,20,4992.00,3768.32,1223.68,Net Banking,Returning
+ORD00235,2025-05-19,Beauty,Skincare,Moisturizer,West,Mumbai,4,1050,10,3780.00,2032.08,1747.92,Cash on Delivery,Loyalty
+ORD00236,2025-12-31,Fashion,Footwear,Running Shoes,West,Mumbai,3,3260,20,7824.00,5834.84,1989.16,UPI,New
+ORD00237,2025-05-24,Electronics,Mobiles,Smartphone B,East,Patna,1,40220,15,34187.00,18908.48,15278.52,Debit Card,New
+ORD00238,2025-11-08,Electronics,Accessories,Smartwatch,East,Kolkata,2,29230,15,49691.00,37007.68,12683.32,Credit Card,Loyalty
+ORD00239,2025-10-15,Beauty,Makeup,Lipstick,West,Mumbai,1,390,15,331.50,258.18,73.32,Net Banking,Returning
+ORD00240,2025-06-16,Home & Kitchen,Kitchenware,Storage Set,West,Ahmedabad,3,3070,15,7828.50,3809.94,4018.56,Debit Card,New
+ORD00241,2025-03-19,Beauty,Personal Care,Body Lotion,South,Chennai,1,2100,5,1995.00,1132.25,862.75,Credit Card,New
+ORD00242,2025-01-25,Sports,Outdoor,Backpack,East,Kolkata,1,2220,10,1998.00,1182.93,815.07,Net Banking,New
+ORD00243,2025-07-29,Fashion,Footwear,Running Shoes,South,Chennai,3,900,15,2295.00,1537.46,757.54,Credit Card,New
+ORD00244,2025-05-28,Beauty,Makeup,Lipstick,East,Patna,1,340,20,272.00,145.94,126.06,Net Banking,New
+ORD00245,2025-01-29,Home & Kitchen,Home Decor,Cushion Set,South,Bengaluru,1,1250,20,1000.00,773.90,226.10,Credit Card,Loyalty
+ORD00246,2025-09-19,Fashion,Footwear,Running Shoes,West,Mumbai,3,650,10,1755.00,1264.04,490.96,Net Banking,Returning
+ORD00247,2025-10-27,Home & Kitchen,Home Decor,Lamp,East,Kolkata,2,620,5,1178.00,593.84,584.16,Net Banking,Loyalty
+ORD00248,2025-05-25,Electronics,Mobiles,Smartphone B,North,Lucknow,1,33170,20,26536.00,16907.00,9629.00,Net Banking,Loyalty
+ORD00249,2025-12-16,Fashion,Footwear,Sneakers,South,Bengaluru,4,410,20,1312.00,893.72,418.28,Net Banking,Returning
+ORD00250,2025-03-14,Home & Kitchen,Kitchenware,Storage Set,West,Ahmedabad,3,1110,5,3163.50,1595.58,1567.92,Debit Card,New
+ORD00251,2025-06-05,Home & Kitchen,Home Decor,Cushion Set,West,Mumbai,3,7980,5,22743.00,15492.43,7250.57,UPI,Loyalty
+ORD00252,2025-12-24,Home & Kitchen,Furniture,Study Table,South,Chennai,1,9750,5,9262.50,5481.07,3781.43,Cash on Delivery,Returning
+ORD00253,2025-03-29,Home & Kitchen,Kitchenware,Mixer Grinder,West,Mumbai,3,5440,15,13872.00,7421.23,6450.77,Cash on Delivery,New
+ORD00254,2025-01-06,Electronics,Accessories,Smartwatch,East,Kolkata,2,27600,20,44160.00,21683.16,22476.84,Net Banking,Returning
+ORD00255,2025-04-27,Fashion,Footwear,Sneakers,East,Kolkata,1,1190,5,1130.50,822.49,308.01,UPI,New
+ORD00256,2025-11-21,Home & Kitchen,Home Decor,Cushion Set,South,Chennai,2,5290,15,8993.00,5083.46,3909.54,Credit Card,Loyalty
+ORD00257,2025-12-05,Beauty,Personal Care,Body Lotion,West,Pune,3,980,10,2646.00,1739.54,906.46,Credit Card,Loyalty
+ORD00258,2025-12-08,Electronics,Accessories,Smartwatch,East,Patna,3,16700,20,40080.00,31195.68,8884.32,Net Banking,New
+ORD00259,2025-08-16,Beauty,Makeup,Foundation,West,Mumbai,4,1360,5,5168.00,2873.78,2294.22,UPI,Returning
+ORD00260,2025-03-29,Beauty,Makeup,Foundation,West,Ahmedabad,3,1760,10,4752.00,3536.13,1215.87,Credit Card,New
+ORD00261,2025-10-26,Electronics,Mobiles,Smartphone A,West,Pune,4,30190,5,114722.00,90311.88,24410.12,Cash on Delivery,New
+ORD00262,2025-03-18,Fashion,Footwear,Sandals,North,Lucknow,1,2600,20,2080.00,1406.20,673.80,Net Banking,Loyalty
+ORD00263,2025-11-10,Electronics,Mobiles,Smartphone C,West,Mumbai,2,16590,5,31521.00,24153.69,7367.31,UPI,Returning
+ORD00264,2025-09-15,Fashion,Footwear,Sneakers,South,Chennai,3,2210,15,5635.50,3811.58,1823.92,Cash on Delivery,Loyalty
+ORD00265,2025-09-13,Electronics,Mobiles,Smartphone A,West,Pune,2,16290,10,29322.00,20515.14,8806.86,Net Banking,New
+ORD00266,2025-09-28,Electronics,Accessories,Smartwatch,East,Patna,2,13630,15,23171.00,14029.37,9141.63,Credit Card,Loyalty
+ORD00267,2025-02-14,Fashion,Women's Clothing,Kurti,North,Jaipur,2,2910,20,4656.00,3278.73,1377.27,Net Banking,Returning
+ORD00268,2025-09-20,Sports,Sportswear,Track Pants,North,Lucknow,1,2610,5,2479.50,1317.81,1161.69,Debit Card,Loyalty
+ORD00269,2025-07-11,Electronics,Laptops,Laptop A,South,Chennai,2,7590,20,12144.00,6151.33,5992.67,Cash on Delivery,Returning
+ORD00270,2025-04-11,Beauty,Skincare,Sunscreen,North,Delhi,4,940,0,3760.00,3005.80,754.20,Credit Card,Returning
+ORD00271,2025-04-11,Sports,Fitness,Dumbbells,West,Mumbai,3,560,5,1596.00,1089.19,506.81,Net Banking,Returning
+ORD00272,2025-08-23,Sports,Sportswear,Sports T-shirt,South,Bengaluru,4,2640,0,10560.00,8032.52,2527.48,Cash on Delivery,Loyalty
+ORD00273,2025-08-12,Electronics,Accessories,Power Bank,East,Patna,4,40430,5,153634.00,97752.06,55881.94,UPI,Loyalty
+ORD00274,2025-08-07,Fashion,Men's Clothing,Jeans,East,Bhubaneswar,3,1250,5,3562.50,2288.20,1274.30,Debit Card,New
+ORD00275,2025-02-19,Sports,Sportswear,Sports T-shirt,West,Ahmedabad,3,2560,10,6912.00,4701.63,2210.37,Credit Card,Returning
+ORD00276,2025-12-21,Home & Kitchen,Home Decor,Wall Art,North,Delhi,4,5360,10,19296.00,15370.45,3925.55,Net Banking,New
+ORD00277,2025-10-31,Electronics,Laptops,Laptop A,West,Mumbai,2,43570,20,69712.00,37212.61,32499.39,Net Banking,New
+ORD00278,2025-09-16,Home & Kitchen,Kitchenware,Storage Set,East,Patna,4,11330,5,43054.00,24545.29,18508.71,Cash on Delivery,Returning
+ORD00279,2025-09-01,Home & Kitchen,Kitchenware,Mixer Grinder,West,Mumbai,4,3790,20,12128.00,7800.97,4327.03,Net Banking,Returning
+ORD00280,2025-07-04,Electronics,Mobiles,Smartphone A,North,Jaipur,3,16400,5,46740.00,29607.66,17132.34,Cash on Delivery,New
+ORD00281,2025-10-11,Home & Kitchen,Kitchenware,Storage Set,West,Ahmedabad,1,8730,20,6984.00,3915.71,3068.29,Cash on Delivery,Returning
+ORD00282,2025-01-04,Home & Kitchen,Furniture,Bookshelf,West,Mumbai,2,2920,20,4672.00,3599.10,1072.90,Credit Card,Loyalty
+ORD00283,2025-02-27,Beauty,Skincare,Moisturizer,East,Patna,2,1930,10,3474.00,2722.83,751.17,Net Banking,New
+ORD00284,2025-07-23,Sports,Sportswear,Training Shorts,North,Delhi,4,430,15,1462.00,712.21,749.79,Debit Card,New
+ORD00285,2025-12-23,Beauty,Skincare,Face Wash,East,Bhubaneswar,3,2030,20,4872.00,3385.74,1486.26,Debit Card,Returning
+ORD00286,2025-07-05,Sports,Outdoor,Backpack,South,Hyderabad,2,1930,15,3281.00,1713.17,1567.83,Credit Card,Returning
+ORD00287,2025-05-30,Electronics,Accessories,Wireless Earbuds,North,Delhi,2,11090,5,21071.00,12658.03,8412.97,Net Banking,New
+ORD00288,2025-02-13,Sports,Outdoor,Backpack,North,Delhi,4,1800,0,7200.00,5580.16,1619.84,Debit Card,New
+ORD00289,2025-01-23,Fashion,Footwear,Sneakers,West,Mumbai,2,1010,0,2020.00,1032.74,987.26,Cash on Delivery,New
+ORD00290,2025-12-28,Electronics,Laptops,Laptop B,North,Jaipur,4,20000,15,68000.00,50058.19,17941.81,Net Banking,New
+ORD00291,2025-12-08,Fashion,Men's Clothing,Casual Shirt,South,Bengaluru,3,1870,10,5049.00,3935.82,1113.18,UPI,Loyalty
+ORD00292,2025-01-24,Sports,Outdoor,Camping Tent,West,Mumbai,4,3420,15,11628.00,5767.67,5860.33,Credit Card,New
+ORD00293,2025-12-20,Sports,Sportswear,Track Pants,South,Chennai,1,2590,10,2331.00,1773.50,557.50,Cash on Delivery,Loyalty
+ORD00294,2025-03-16,Electronics,Accessories,Wireless Earbuds,West,Ahmedabad,4,38810,0,155240.00,114035.52,41204.48,Cash on Delivery,Loyalty
+ORD00295,2025-02-18,Fashion,Men's Clothing,Casual Shirt,West,Mumbai,2,1080,15,1836.00,1123.88,712.12,UPI,New
+ORD00296,2025-04-29,Home & Kitchen,Furniture,Office Chair,North,Jaipur,3,6240,0,18720.00,13677.44,5042.56,UPI,Returning
+ORD00297,2025-02-09,Fashion,Footwear,Sneakers,East,Patna,4,1730,20,5536.00,4381.36,1154.64,Cash on Delivery,New
+ORD00298,2025-01-25,Fashion,Men's Clothing,Jeans,West,Mumbai,4,2640,15,8976.00,7101.92,1874.08,Net Banking,Returning
+ORD00299,2025-06-27,Sports,Sportswear,Training Shorts,North,Delhi,2,450,5,855.00,459.23,395.77,Cash on Delivery,New
+ORD00300,2025-01-31,Fashion,Footwear,Running Shoes,West,Mumbai,2,2550,20,4080.00,3186.22,893.78,Net Banking,New
+ORD00301,2025-07-29,Home & Kitchen,Home Decor,Lamp,North,Delhi,4,10400,20,33280.00,25538.51,7741.49,Debit Card,New
+ORD00302,2025-11-01,Fashion,Footwear,Running Shoes,South,Hyderabad,4,1230,5,4674.00,2390.30,2283.70,Cash on Delivery,New
+ORD00303,2025-09-27,Fashion,Footwear,Sandals,North,Lucknow,2,2960,5,5624.00,2922.11,2701.89,Debit Card,Returning
+ORD00304,2025-12-21,Fashion,Footwear,Sneakers,West,Pune,3,3440,20,8256.00,5866.37,2389.63,Cash on Delivery,Loyalty
+ORD00305,2025-04-26,Sports,Fitness,Yoga Mat,South,Hyderabad,1,1330,5,1263.50,871.29,392.21,Net Banking,Returning
+ORD00306,2025-04-17,Sports,Fitness,Yoga Mat,West,Ahmedabad,1,1900,0,1900.00,1390.92,509.08,Debit Card,Returning
+ORD00307,2025-02-04,Fashion,Footwear,Sandals,East,Bhubaneswar,1,1670,15,1419.50,952.76,466.74,Net Banking,Loyalty
+ORD00308,2025-03-26,Home & Kitchen,Kitchenware,Mixer Grinder,West,Mumbai,4,5200,0,20800.00,14241.45,6558.55,Credit Card,Loyalty
+ORD00309,2025-05-03,Sports,Fitness,Yoga Mat,East,Bhubaneswar,3,4780,15,12189.00,8477.34,3711.66,Net Banking,Returning
+ORD00310,2025-12-13,Electronics,Mobiles,Smartphone A,South,Bengaluru,4,35620,0,142480.00,88574.13,53905.87,Debit Card,New
+ORD00311,2025-05-23,Beauty,Makeup,Foundation,North,Lucknow,2,1830,20,2928.00,1728.13,1199.87,UPI,Loyalty
+ORD00312,2025-12-07,Fashion,Men's Clothing,Casual Shirt,West,Pune,1,2800,10,2520.00,1587.78,932.22,Cash on Delivery,New
+ORD00313,2025-11-10,Beauty,Personal Care,Body Lotion,East,Kolkata,1,330,0,330.00,237.31,92.69,Cash on Delivery,New
+ORD00314,2025-03-22,Home & Kitchen,Home Decor,Lamp,South,Bengaluru,3,11530,20,27672.00,14949.21,12722.79,Cash on Delivery,Returning
+ORD00315,2025-04-22,Fashion,Footwear,Running Shoes,South,Bengaluru,1,2740,20,2192.00,1362.14,829.86,Credit Card,New
+ORD00316,2025-02-19,Sports,Fitness,Dumbbells,East,Patna,2,610,20,976.00,522.19,453.81,Net Banking,Returning
+ORD00317,2025-07-20,Electronics,Accessories,Wireless Earbuds,East,Kolkata,3,16810,5,47908.50,37898.24,10010.26,Net Banking,New
+ORD00318,2025-08-14,Beauty,Personal Care,Body Lotion,West,Mumbai,4,420,20,1344.00,993.71,350.29,UPI,Loyalty
+ORD00319,2025-07-10,Sports,Outdoor,Camping Tent,West,Mumbai,4,950,10,3420.00,1902.12,1517.88,Cash on Delivery,New
+ORD00320,2025-02-05,Home & Kitchen,Kitchenware,Storage Set,North,Delhi,2,10360,10,18648.00,13975.72,4672.28,Debit Card,Returning
+ORD00321,2025-09-02,Sports,Sportswear,Training Shorts,East,Patna,3,940,5,2679.00,1871.11,807.89,Credit Card,New
+ORD00322,2025-12-08,Electronics,Accessories,Power Bank,North,Lucknow,4,34060,10,122616.00,86104.75,36511.25,Cash on Delivery,New
+ORD00323,2025-12-08,Electronics,Laptops,Laptop B,East,Kolkata,4,17610,0,70440.00,40320.94,30119.06,Debit Card,Returning
+ORD00324,2025-06-10,Electronics,Laptops,Laptop A,East,Kolkata,3,37910,20,90984.00,62301.95,28682.05,Net Banking,New
+ORD00325,2025-04-15,Beauty,Personal Care,Body Lotion,South,Hyderabad,3,990,10,2673.00,1617.09,1055.91,Debit Card,Returning
+ORD00326,2025-06-07,Beauty,Personal Care,Hair Dryer,West,Pune,2,840,5,1596.00,1154.78,441.22,UPI,New
+ORD00327,2025-10-29,Electronics,Laptops,Laptop A,West,Mumbai,1,43070,10,38763.00,22274.17,16488.83,Credit Card,New
+ORD00328,2025-05-13,Beauty,Skincare,Sunscreen,West,Pune,2,560,20,896.00,639.71,256.29,UPI,New
+ORD00329,2025-06-13,Fashion,Women's Clothing,Handbag,West,Mumbai,2,1550,10,2790.00,1983.49,806.51,Cash on Delivery,Returning
+ORD00330,2025-01-10,Electronics,Laptops,Laptop B,East,Kolkata,1,14790,15,12571.50,7663.51,4907.99,UPI,Returning
+ORD00331,2025-01-23,Fashion,Footwear,Sneakers,North,Delhi,2,2830,5,5377.00,2655.44,2721.56,Credit Card,New
+ORD00332,2025-10-21,Fashion,Footwear,Running Shoes,North,Delhi,2,3210,0,6420.00,3541.45,2878.55,Credit Card,Returning
+ORD00333,2025-05-19,Electronics,Accessories,Wireless Earbuds,North,Jaipur,4,2380,10,8568.00,5082.03,3485.97,Debit Card,Returning
+ORD00334,2025-06-27,Beauty,Personal Care,Hair Dryer,West,Ahmedabad,2,260,10,468.00,289.33,178.67,UPI,New
+ORD00335,2025-04-08,Sports,Outdoor,Backpack,West,Ahmedabad,2,3430,5,6517.00,3830.09,2686.91,Cash on Delivery,New
+ORD00336,2025-08-25,Electronics,Mobiles,Smartphone C,South,Chennai,1,25410,10,22869.00,11752.00,11117.00,Credit Card,New
+ORD00337,2025-08-30,Electronics,Mobiles,Smartphone C,East,Kolkata,1,17910,15,15223.50,11950.43,3273.07,Credit Card,New
+ORD00338,2025-08-09,Beauty,Skincare,Face Wash,North,Lucknow,4,1610,20,5152.00,4115.62,1036.38,Cash on Delivery,New
+ORD00339,2025-01-12,Sports,Outdoor,Camping Tent,North,Jaipur,4,3650,5,13870.00,10823.72,3046.28,Cash on Delivery,Returning
+ORD00340,2025-11-26,Home & Kitchen,Home Decor,Wall Art,West,Mumbai,1,4750,10,4275.00,2301.74,1973.26,Debit Card,Returning
+ORD00341,2025-06-05,Sports,Outdoor,Camping Tent,South,Hyderabad,2,400,0,800.00,413.17,386.83,Net Banking,Loyalty
+ORD00342,2025-05-26,Home & Kitchen,Kitchenware,Cookware Set,North,Lucknow,2,3140,20,5024.00,3277.76,1746.24,Net Banking,Loyalty
+ORD00343,2025-01-28,Beauty,Skincare,Face Wash,North,Jaipur,4,1850,0,7400.00,4755.04,2644.96,Cash on Delivery,New
+ORD00344,2025-11-20,Sports,Sportswear,Track Pants,North,Jaipur,1,4440,5,4218.00,2043.57,2174.43,Debit Card,Loyalty
+ORD00345,2025-07-17,Beauty,Makeup,Lipstick,South,Bengaluru,2,1170,15,1989.00,1141.77,847.23,Net Banking,Returning
+ORD00346,2025-04-17,Beauty,Personal Care,Body Lotion,South,Hyderabad,3,1060,20,2544.00,1810.04,733.96,Credit Card,New
+ORD00347,2025-06-15,Sports,Outdoor,Backpack,South,Hyderabad,1,700,10,630.00,410.52,219.48,Credit Card,Returning
+ORD00348,2025-06-05,Sports,Outdoor,Water Bottle,North,Jaipur,4,1690,15,5746.00,4326.19,1419.81,Net Banking,New
+ORD00349,2025-10-17,Sports,Fitness,Yoga Mat,North,Delhi,4,3820,15,12988.00,9362.12,3625.88,Debit Card,Returning
+ORD00350,2025-04-21,Sports,Outdoor,Backpack,West,Pune,3,2520,15,6426.00,3856.63,2569.37,Credit Card,Loyalty
+ORD00351,2025-09-28,Home & Kitchen,Home Decor,Cushion Set,North,Jaipur,2,2860,0,5720.00,3268.22,2451.78,Net Banking,New
+ORD00352,2025-01-11,Electronics,Accessories,Wireless Earbuds,West,Pune,2,41660,10,74988.00,49945.65,25042.35,Net Banking,New
+ORD00353,2025-01-31,Sports,Outdoor,Camping Tent,North,Delhi,1,3420,10,3078.00,1959.02,1118.98,Debit Card,New
+ORD00354,2025-03-26,Fashion,Footwear,Sandals,West,Mumbai,1,1740,15,1479.00,908.22,570.78,UPI,Loyalty
+ORD00355,2025-03-17,Sports,Fitness,Yoga Mat,East,Patna,4,390,15,1326.00,944.44,381.56,Cash on Delivery,New
+ORD00356,2025-01-30,Beauty,Skincare,Sunscreen,East,Bhubaneswar,2,1570,15,2669.00,1835.90,833.10,Debit Card,Loyalty
+ORD00357,2025-08-12,Sports,Fitness,Dumbbells,East,Bhubaneswar,4,1970,5,7486.00,4021.06,3464.94,Net Banking,Returning
+ORD00358,2025-11-06,Home & Kitchen,Furniture,Study Table,South,Bengaluru,4,7990,15,27166.00,20115.59,7050.41,Net Banking,New
+ORD00359,2025-01-09,Fashion,Women's Clothing,Dress,South,Hyderabad,4,2880,10,10368.00,6544.69,3823.31,UPI,Loyalty
+ORD00360,2025-01-13,Fashion,Footwear,Sandals,West,Mumbai,4,1720,0,6880.00,3328.81,3551.19,UPI,New
+ORD00361,2025-01-21,Beauty,Makeup,Lipstick,East,Bhubaneswar,4,1540,0,6160.00,3176.39,2983.61,Credit Card,New
+ORD00362,2025-01-29,Home & Kitchen,Furniture,Study Table,West,Mumbai,1,2400,15,2040.00,1301.76,738.24,Cash on Delivery,New
+ORD00363,2025-06-07,Electronics,Mobiles,Smartphone C,South,Hyderabad,2,38200,15,64940.00,46230.76,18709.24,Cash on Delivery,New
+ORD00364,2025-08-04,Home & Kitchen,Home Decor,Cushion Set,East,Kolkata,3,6210,0,18630.00,9334.63,9295.37,Net Banking,Loyalty
+ORD00365,2025-10-10,Fashion,Footwear,Sandals,South,Bengaluru,1,2370,15,2014.50,1050.17,964.33,Net Banking,Loyalty
+ORD00366,2025-03-12,Home & Kitchen,Home Decor,Lamp,East,Kolkata,3,2540,20,6096.00,3519.64,2576.36,Net Banking,New
+ORD00367,2025-12-12,Sports,Outdoor,Water Bottle,South,Bengaluru,1,4030,20,3224.00,1754.95,1469.05,Cash on Delivery,Loyalty
+ORD00368,2025-11-20,Home & Kitchen,Home Decor,Wall Art,South,Bengaluru,4,1410,0,5640.00,3768.26,1871.74,UPI,New
+ORD00369,2025-12-25,Beauty,Personal Care,Body Lotion,West,Pune,2,2010,0,4020.00,2653.23,1366.77,Credit Card,New
+ORD00370,2025-12-31,Home & Kitchen,Furniture,Study Table,North,Jaipur,3,6010,0,18030.00,14065.81,3964.19,UPI,Returning
+ORD00371,2025-07-15,Fashion,Footwear,Sneakers,East,Patna,3,760,15,1938.00,979.14,958.86,Net Banking,Returning
+ORD00372,2025-09-10,Home & Kitchen,Home Decor,Lamp,West,Pune,1,8250,5,7837.50,5449.13,2388.37,Cash on Delivery,Loyalty
+ORD00373,2025-12-11,Sports,Outdoor,Water Bottle,West,Mumbai,4,990,5,3762.00,2009.70,1752.30,UPI,Loyalty
+ORD00374,2025-01-08,Beauty,Skincare,Face Wash,North,Lucknow,3,1990,0,5970.00,4536.50,1433.50,UPI,Loyalty
+ORD00375,2025-10-21,Electronics,Laptops,Laptop A,South,Bengaluru,1,25710,20,20568.00,15998.05,4569.95,Cash on Delivery,Loyalty
+ORD00376,2025-07-31,Home & Kitchen,Kitchenware,Mixer Grinder,East,Bhubaneswar,3,6590,20,15816.00,10979.49,4836.51,Cash on Delivery,Loyalty
+ORD00377,2025-02-27,Home & Kitchen,Home Decor,Wall Art,West,Pune,4,6270,10,22572.00,11352.23,11219.77,UPI,Loyalty
+ORD00378,2025-09-08,Sports,Outdoor,Water Bottle,West,Mumbai,2,3600,10,6480.00,3769.10,2710.90,Debit Card,Returning
+ORD00379,2025-03-12,Fashion,Footwear,Sandals,South,Chennai,1,2140,15,1819.00,1258.54,560.46,UPI,New
+ORD00380,2025-02-19,Electronics,Laptops,Laptop B,South,Hyderabad,4,4640,20,14848.00,7695.14,7152.86,Cash on Delivery,Loyalty
+ORD00381,2025-07-19,Sports,Outdoor,Backpack,South,Bengaluru,1,700,20,560.00,392.99,167.01,Credit Card,New
+ORD00382,2025-07-11,Electronics,Mobiles,Smartphone C,West,Ahmedabad,1,5150,0,5150.00,2688.48,2461.52,UPI,Loyalty
+ORD00383,2025-02-25,Electronics,Laptops,Laptop B,South,Chennai,3,31770,20,76248.00,47564.28,28683.72,Credit Card,New
+ORD00384,2025-02-16,Beauty,Skincare,Moisturizer,South,Chennai,3,980,20,2352.00,1651.86,700.14,Credit Card,Loyalty
+ORD00385,2025-08-23,Home & Kitchen,Furniture,Office Chair,East,Bhubaneswar,2,3850,5,7315.00,5141.19,2173.81,Cash on Delivery,Loyalty
+ORD00386,2025-05-05,Beauty,Personal Care,Trimmer,North,Delhi,2,1410,5,2679.00,1953.51,725.49,Debit Card,New
+ORD00387,2025-05-05,Beauty,Makeup,Foundation,North,Jaipur,2,490,20,784.00,546.07,237.93,Credit Card,New
+ORD00388,2025-09-11,Electronics,Laptops,Laptop A,North,Jaipur,3,24740,0,74220.00,38803.76,35416.24,UPI,Loyalty
+ORD00389,2025-10-11,Sports,Fitness,Dumbbells,South,Chennai,2,2110,15,3587.00,2779.38,807.62,Net Banking,New
+ORD00390,2025-06-01,Electronics,Mobiles,Smartphone A,West,Mumbai,2,24290,5,46151.00,25975.98,20175.02,Credit Card,New
+ORD00391,2025-10-23,Fashion,Men's Clothing,Casual Shirt,East,Patna,4,3500,0,14000.00,10632.72,3367.28,UPI,New
+ORD00392,2025-07-21,Beauty,Skincare,Sunscreen,South,Chennai,4,590,0,2360.00,1269.12,1090.88,UPI,Returning
+ORD00393,2025-04-07,Sports,Fitness,Yoga Mat,East,Patna,1,4070,20,3256.00,1898.53,1357.47,Net Banking,Loyalty
+ORD00394,2025-09-06,Home & Kitchen,Furniture,Bookshelf,North,Delhi,1,5150,20,4120.00,2036.44,2083.56,Cash on Delivery,Loyalty
+ORD00395,2025-03-09,Sports,Sportswear,Training Shorts,East,Patna,3,4730,0,14190.00,9773.52,4416.48,Debit Card,Returning
+ORD00396,2025-02-25,Electronics,Mobiles,Smartphone A,South,Chennai,3,37530,20,90072.00,58250.94,31821.06,UPI,Returning
+ORD00397,2025-08-05,Home & Kitchen,Furniture,Bookshelf,South,Bengaluru,1,8360,5,7942.00,6110.39,1831.61,Credit Card,Returning
+ORD00398,2025-12-01,Sports,Outdoor,Camping Tent,West,Ahmedabad,4,2240,5,8512.00,4139.77,4372.23,Debit Card,Returning
+ORD00399,2025-11-11,Beauty,Makeup,Mascara,West,Ahmedabad,2,1140,10,2052.00,1409.66,642.34,Debit Card,Loyalty
+ORD00400,2025-11-24,Electronics,Laptops,Laptop B,West,Mumbai,2,19810,0,39620.00,28162.03,11457.97,Net Banking,Returning
+ORD00401,2025-08-12,Fashion,Men's Clothing,Jacket,East,Patna,2,1220,10,2196.00,1519.87,676.13,Credit Card,New
+ORD00402,2025-12-09,Sports,Sportswear,Training Shorts,South,Chennai,3,4080,0,12240.00,7508.55,4731.45,Net Banking,Loyalty
+ORD00403,2025-03-12,Fashion,Women's Clothing,Dress,North,Delhi,1,1550,10,1395.00,869.48,525.52,Cash on Delivery,Returning
+ORD00404,2025-04-23,Sports,Sportswear,Training Shorts,East,Patna,1,3550,15,3017.50,1607.48,1410.02,UPI,Loyalty
+ORD00405,2025-09-20,Electronics,Accessories,Wireless Earbuds,North,Lucknow,4,15340,20,49088.00,31722.82,17365.18,Credit Card,Loyalty
+ORD00406,2025-10-10,Beauty,Makeup,Foundation,North,Jaipur,3,1000,10,2700.00,1948.19,751.81,Cash on Delivery,New
+ORD00407,2025-09-01,Home & Kitchen,Home Decor,Wall Art,West,Ahmedabad,3,3640,0,10920.00,7135.44,3784.56,Credit Card,New
+ORD00408,2025-03-23,Electronics,Mobiles,Smartphone C,West,Mumbai,3,27080,5,77178.00,61488.71,15689.29,Credit Card,New
+ORD00409,2025-01-17,Electronics,Accessories,Power Bank,North,Lucknow,4,28360,15,96424.00,54315.22,42108.78,Net Banking,New
+ORD00410,2025-11-12,Fashion,Footwear,Sandals,North,Delhi,1,3260,5,3097.00,2255.23,841.77,UPI,Loyalty
+ORD00411,2025-02-08,Electronics,Mobiles,Smartphone A,North,Lucknow,3,43100,5,122835.00,68752.74,54082.26,Debit Card,Loyalty
+ORD00412,2025-12-24,Electronics,Laptops,Laptop A,North,Delhi,2,36050,0,72100.00,35228.28,36871.72,Net Banking,Loyalty
+ORD00413,2025-08-23,Electronics,Accessories,Smartwatch,North,Lucknow,4,15930,5,60534.00,38217.96,22316.04,UPI,New
+ORD00414,2025-03-30,Sports,Outdoor,Water Bottle,North,Lucknow,4,3040,0,12160.00,7326.25,4833.75,UPI,New
+ORD00415,2025-11-04,Electronics,Laptops,Laptop A,South,Chennai,1,38380,5,36461.00,25194.72,11266.28,UPI,Returning
+ORD00416,2025-08-08,Sports,Sportswear,Sports T-shirt,South,Bengaluru,1,740,5,703.00,503.18,199.82,Cash on Delivery,Returning
+ORD00417,2025-09-06,Fashion,Men's Clothing,Jacket,West,Mumbai,1,1980,20,1584.00,1005.91,578.09,UPI,Returning
+ORD00418,2025-09-21,Home & Kitchen,Home Decor,Wall Art,West,Mumbai,2,4610,5,8759.00,5825.38,2933.62,Cash on Delivery,Returning
+ORD00419,2025-12-02,Sports,Fitness,Dumbbells,East,Patna,1,2460,15,2091.00,1385.75,705.25,UPI,Loyalty
+ORD00420,2025-12-29,Home & Kitchen,Kitchenware,Storage Set,East,Patna,3,9630,10,26001.00,13706.25,12294.75,Credit Card,Loyalty
+ORD00421,2025-08-16,Fashion,Footwear,Sandals,West,Pune,2,1850,5,3515.00,2023.18,1491.82,Credit Card,Returning
+ORD00422,2025-02-04,Electronics,Mobiles,Smartphone B,South,Bengaluru,1,25120,0,25120.00,15277.47,9842.53,Cash on Delivery,Returning
+ORD00423,2025-04-09,Fashion,Men's Clothing,Jeans,East,Kolkata,2,2850,10,5130.00,3164.42,1965.58,Net Banking,New
+ORD00424,2025-02-14,Sports,Sportswear,Track Pants,West,Pune,4,1590,5,6042.00,4430.22,1611.78,Net Banking,New
+ORD00425,2025-05-31,Electronics,Accessories,Power Bank,South,Bengaluru,1,13140,5,12483.00,8123.26,4359.74,Cash on Delivery,Returning
+ORD00426,2025-04-19,Fashion,Footwear,Sneakers,West,Pune,4,850,5,3230.00,2440.55,789.45,Net Banking,New
+ORD00427,2025-11-26,Home & Kitchen,Home Decor,Wall Art,North,Delhi,1,9940,0,9940.00,5585.65,4354.35,UPI,Loyalty
+ORD00428,2025-03-15,Beauty,Personal Care,Body Lotion,West,Ahmedabad,2,780,5,1482.00,1016.82,465.18,UPI,Loyalty
+ORD00429,2025-09-04,Beauty,Makeup,Foundation,South,Bengaluru,1,560,0,560.00,333.12,226.88,Net Banking,Returning
+ORD00430,2025-08-14,Beauty,Skincare,Moisturizer,West,Pune,3,850,20,2040.00,1555.81,484.19,Cash on Delivery,Returning
+ORD00431,2025-02-06,Home & Kitchen,Home Decor,Wall Art,South,Hyderabad,4,10890,5,41382.00,27854.32,13527.68,Debit Card,Returning
+ORD00432,2025-11-21,Sports,Outdoor,Camping Tent,North,Lucknow,2,2480,10,4464.00,2229.31,2234.69,Debit Card,Loyalty
+ORD00433,2025-11-22,Fashion,Men's Clothing,Jeans,North,Jaipur,3,3380,5,9633.00,5960.98,3672.02,UPI,Loyalty
+ORD00434,2025-11-18,Fashion,Footwear,Running Shoes,South,Bengaluru,1,2820,5,2679.00,1490.25,1188.75,Net Banking,New
+ORD00435,2025-08-04,Beauty,Makeup,Foundation,North,Delhi,3,670,15,1708.50,1079.80,628.70,Credit Card,Loyalty
+ORD00436,2025-06-20,Sports,Fitness,Resistance Bands,East,Kolkata,3,3970,0,11910.00,8435.65,3474.35,UPI,Loyalty
+ORD00437,2025-08-04,Fashion,Footwear,Sneakers,East,Bhubaneswar,4,2130,0,8520.00,6390.50,2129.50,Credit Card,Returning
+ORD00438,2025-08-15,Home & Kitchen,Kitchenware,Cookware Set,West,Pune,4,4330,0,17320.00,10996.86,6323.14,Credit Card,New
+ORD00439,2025-10-01,Sports,Outdoor,Camping Tent,West,Pune,2,1290,5,2451.00,1389.52,1061.48,Debit Card,Loyalty
+ORD00440,2025-01-10,Electronics,Mobiles,Smartphone A,South,Hyderabad,3,42010,0,126030.00,81859.29,44170.71,UPI,Returning
+ORD00441,2025-07-16,Fashion,Men's Clothing,Jeans,West,Pune,1,1390,15,1181.50,582.04,599.46,Cash on Delivery,New
+ORD00442,2025-04-15,Sports,Outdoor,Water Bottle,North,Lucknow,4,1320,20,4224.00,3246.73,977.27,Net Banking,New
+ORD00443,2025-10-11,Sports,Fitness,Yoga Mat,North,Delhi,2,370,15,629.00,448.23,180.77,Credit Card,Loyalty
+ORD00444,2025-08-31,Sports,Fitness,Yoga Mat,South,Hyderabad,1,4100,10,3690.00,2514.48,1175.52,Debit Card,New
+ORD00445,2025-12-02,Fashion,Women's Clothing,Handbag,West,Mumbai,2,2020,0,4040.00,2937.45,1102.55,Net Banking,Returning
+ORD00446,2025-06-02,Sports,Fitness,Resistance Bands,South,Bengaluru,3,2890,15,7369.50,4561.87,2807.63,Cash on Delivery,Returning
+ORD00447,2025-11-24,Home & Kitchen,Kitchenware,Mixer Grinder,West,Ahmedabad,4,10860,10,39096.00,29339.60,9756.40,Cash on Delivery,Loyalty
+ORD00448,2025-08-31,Home & Kitchen,Kitchenware,Cookware Set,South,Hyderabad,3,10970,20,26328.00,14845.95,11482.05,Debit Card,Returning
+ORD00449,2025-07-15,Sports,Fitness,Yoga Mat,West,Ahmedabad,1,4090,20,3272.00,1605.24,1666.76,Credit Card,New
+ORD00450,2025-11-03,Beauty,Makeup,Lipstick,South,Bengaluru,2,1870,15,3179.00,2159.24,1019.76,Debit Card,New
+ORD00451,2025-07-13,Electronics,Mobiles,Smartphone A,East,Kolkata,1,33990,5,32290.50,24165.04,8125.46,Cash on Delivery,Loyalty
+ORD00452,2025-09-09,Fashion,Footwear,Running Shoes,South,Chennai,3,2910,0,8730.00,6270.98,2459.02,Net Banking,Returning
+ORD00453,2025-12-24,Fashion,Footwear,Running Shoes,East,Bhubaneswar,2,2260,10,4068.00,3241.60,826.40,Net Banking,Loyalty
+ORD00454,2025-11-05,Electronics,Accessories,Wireless Earbuds,West,Pune,4,15440,5,58672.00,38369.49,20302.51,Net Banking,Loyalty
+ORD00455,2025-06-29,Fashion,Women's Clothing,Dress,East,Bhubaneswar,2,1690,15,2873.00,1438.91,1434.09,Credit Card,Loyalty
+ORD00456,2025-12-17,Beauty,Skincare,Sunscreen,South,Chennai,2,1360,20,2176.00,1322.48,853.52,Net Banking,New
+ORD00457,2025-11-02,Electronics,Mobiles,Smartphone A,West,Pune,1,26280,15,22338.00,17337.07,5000.93,UPI,Loyalty
+ORD00458,2025-05-22,Beauty,Makeup,Foundation,South,Hyderabad,4,1230,15,4182.00,3009.11,1172.89,Cash on Delivery,New
+ORD00459,2025-03-06,Home & Kitchen,Furniture,Study Table,North,Delhi,3,3050,10,8235.00,6496.80,1738.20,Credit Card,Loyalty
+ORD00460,2025-06-14,Electronics,Accessories,Wireless Earbuds,South,Hyderabad,3,9660,20,23184.00,14762.28,8421.72,Credit Card,Returning
+ORD00461,2025-11-09,Fashion,Women's Clothing,Handbag,East,Kolkata,3,560,0,1680.00,899.21,780.79,Credit Card,New
+ORD00462,2025-04-05,Home & Kitchen,Kitchenware,Storage Set,West,Mumbai,4,6230,10,22428.00,12195.99,10232.01,Cash on Delivery,Loyalty
+ORD00463,2025-09-29,Electronics,Mobiles,Smartphone B,South,Chennai,2,17440,5,33136.00,15913.09,17222.91,Debit Card,Returning
+ORD00464,2025-01-29,Home & Kitchen,Furniture,Office Chair,South,Bengaluru,4,1030,15,3502.00,1861.01,1640.99,Debit Card,New
+ORD00465,2025-02-26,Electronics,Laptops,Laptop B,West,Mumbai,1,22280,5,21166.00,10532.23,10633.77,Debit Card,Loyalty
+ORD00466,2025-04-15,Fashion,Footwear,Sneakers,East,Kolkata,1,2040,15,1734.00,946.96,787.04,UPI,Loyalty
+ORD00467,2025-04-24,Electronics,Laptops,Laptop B,South,Bengaluru,3,18490,15,47149.50,31540.40,15609.10,Debit Card,Loyalty
+ORD00468,2025-11-16,Sports,Outdoor,Backpack,North,Lucknow,3,1800,10,4860.00,2913.37,1946.63,Cash on Delivery,Returning
+ORD00469,2025-05-25,Home & Kitchen,Furniture,Study Table,East,Bhubaneswar,4,10160,10,36576.00,27181.70,9394.30,UPI,Loyalty
+ORD00470,2025-07-09,Home & Kitchen,Home Decor,Lamp,South,Hyderabad,4,4510,20,14432.00,8623.09,5808.91,UPI,Returning
+ORD00471,2025-02-19,Home & Kitchen,Kitchenware,Mixer Grinder,North,Delhi,3,7260,10,19602.00,9718.45,9883.55,Debit Card,Returning
+ORD00472,2025-03-15,Beauty,Makeup,Foundation,East,Bhubaneswar,4,1070,5,4066.00,3050.03,1015.97,Debit Card,Returning
+ORD00473,2025-12-22,Sports,Fitness,Dumbbells,South,Hyderabad,3,780,20,1872.00,1251.30,620.70,Net Banking,Loyalty
+ORD00474,2025-05-31,Beauty,Skincare,Sunscreen,East,Patna,4,1560,10,5616.00,3596.89,2019.11,UPI,Loyalty
+ORD00475,2025-10-19,Home & Kitchen,Furniture,Office Chair,East,Kolkata,2,5600,15,9520.00,6169.62,3350.38,Cash on Delivery,New
+ORD00476,2025-11-26,Sports,Outdoor,Camping Tent,West,Pune,2,2570,10,4626.00,3674.17,951.83,Cash on Delivery,Returning
+ORD00477,2025-03-19,Beauty,Personal Care,Trimmer,South,Bengaluru,1,1470,20,1176.00,666.20,509.80,Debit Card,Loyalty
+ORD00478,2025-01-05,Beauty,Makeup,Foundation,West,Ahmedabad,1,1450,20,1160.00,776.19,383.81,Debit Card,New
+ORD00479,2025-05-28,Home & Kitchen,Kitchenware,Cookware Set,North,Lucknow,2,1590,10,2862.00,2231.35,630.65,Cash on Delivery,Returning
+ORD00480,2025-07-12,Home & Kitchen,Home Decor,Wall Art,South,Chennai,4,8840,20,28288.00,21051.23,7236.77,Net Banking,Returning
+ORD00481,2025-07-17,Home & Kitchen,Kitchenware,Cookware Set,East,Patna,3,8250,5,23512.50,15212.63,8299.87,Debit Card,Loyalty
+ORD00482,2025-02-25,Electronics,Laptops,Laptop B,South,Bengaluru,2,7240,10,13032.00,9241.45,3790.55,UPI,Returning
+ORD00483,2025-10-05,Fashion,Footwear,Running Shoes,North,Lucknow,2,2720,15,4624.00,3564.86,1059.14,Cash on Delivery,Loyalty
+ORD00484,2025-06-29,Sports,Sportswear,Training Shorts,South,Bengaluru,1,4790,5,4550.50,3612.50,938.00,Credit Card,Returning
+ORD00485,2025-09-09,Home & Kitchen,Kitchenware,Storage Set,East,Patna,4,9410,20,30112.00,20962.62,9149.38,Cash on Delivery,Loyalty
+ORD00486,2025-08-20,Fashion,Women's Clothing,Dress,West,Ahmedabad,1,1890,15,1606.50,1281.52,324.98,Credit Card,New
+ORD00487,2025-07-25,Beauty,Personal Care,Trimmer,East,Bhubaneswar,3,490,0,1470.00,1042.17,427.83,Cash on Delivery,New
+ORD00488,2025-04-11,Beauty,Personal Care,Trimmer,South,Hyderabad,3,2120,0,6360.00,4190.13,2169.87,UPI,New
+ORD00489,2025-11-14,Electronics,Laptops,Laptop A,South,Bengaluru,3,9640,10,26028.00,18134.30,7893.70,Cash on Delivery,Returning
+ORD00490,2025-06-01,Electronics,Accessories,Wireless Earbuds,North,Lucknow,1,27400,5,26030.00,16753.64,9276.36,Cash on Delivery,Loyalty
+ORD00491,2025-08-03,Beauty,Skincare,Sunscreen,West,Ahmedabad,3,1980,15,5049.00,2762.95,2286.05,Debit Card,Loyalty
+ORD00492,2025-08-11,Sports,Outdoor,Backpack,East,Patna,2,4810,15,8177.00,4220.25,3956.75,Cash on Delivery,Loyalty
+ORD00493,2025-12-20,Beauty,Personal Care,Hair Dryer,West,Pune,2,950,5,1805.00,880.91,924.09,Credit Card,New
+ORD00494,2025-10-18,Beauty,Makeup,Mascara,North,Delhi,3,1410,5,4018.50,2279.48,1739.02,UPI,New
+ORD00495,2025-11-19,Electronics,Accessories,Power Bank,South,Bengaluru,3,5670,15,14458.50,10494.99,3963.51,Net Banking,Loyalty
+ORD00496,2025-09-02,Beauty,Personal Care,Body Lotion,West,Ahmedabad,3,360,0,1080.00,717.50,362.50,Cash on Delivery,Loyalty
+ORD00497,2025-09-27,Fashion,Men's Clothing,Jeans,South,Chennai,1,1390,15,1181.50,834.13,347.37,Credit Card,Loyalty
+ORD00498,2025-08-14,Sports,Fitness,Dumbbells,West,Mumbai,3,1140,5,3249.00,1691.02,1557.98,Debit Card,New
+ORD00499,2025-12-11,Electronics,Mobiles,Smartphone A,East,Patna,1,29620,0,29620.00,16337.19,13282.81,Net Banking,Returning
+ORD00500,2025-04-01,Fashion,Footwear,Running Shoes,West,Pune,4,2440,5,9272.00,5041.60,4230.40,Debit Card,Returning
