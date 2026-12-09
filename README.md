@@ -52,7 +52,7 @@ Calculated directly from the supplied synthetic dataset:
 - Highest sales customer segment: **Loyalty** (₹31,33,487.50).
 - Profit is net sales less estimated synthetic cost; it is not audited financial data.
 
-## Tools and workflow
+## Automated validation\n\nA GitHub Actions workflow runs the Python data-quality analysis and PostgreSQL business queries against all 500 CSV records. It saves the execution output in `reports/` after a successful run.\n\n## Tools and workflow
 1. Inspect and validate the CSV using Python.
 2. Import the CSV into PostgreSQL as `ecommerce_orders`.
 3. Run [sql/analysis_queries.sql](sql/analysis_queries.sql) to answer the business questions.
