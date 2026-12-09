@@ -34,7 +34,7 @@ Currency: INR
 | payment_method | Payment type |
 | customer_segment | New, Returning or Loyalty |
 
-## Headline results
+See [DATA_VALIDATION.md](docs/DATA_VALIDATION.md) for row-level uniqueness, missing-value and financial arithmetic checks.\n\n## Headline results
 Calculated directly from the supplied synthetic dataset:
 
 | KPI | Result |
