@@ -16,7 +16,7 @@ A beginner-friendly retail analytics case study using SQL and Python to examine 
 ## Dataset
 File: [data/orders.csv](data/orders.csv)  
 Rows: 500 records (one row per unique order)  
-Date range: 1 January 2025 to 31 December 2025  
+Date range: 2 January 2025 to 31 December 2025  
 Currency: INR
 
 | Column | Meaning |
@@ -25,7 +25,7 @@ Currency: INR
 | order_date | Order date |
 | category / subcategory / product | Product hierarchy |
 | region / city | Customer shipping geography |
-| quantity | Units in the order line |
+| quantity | Units in the order |
 | unit_price_inr | Unit selling price before discount |
 | discount_pct | Discount percentage |
 | sales_inr | Net sales after discount |
@@ -35,29 +35,29 @@ Currency: INR
 | customer_segment | New, Returning or Loyalty |
 
 ## Headline results
-Calculated from the supplied synthetic dataset:
+Calculated directly from the supplied synthetic dataset:
 
 | KPI | Result |
 |---|---:|
 | Orders | 500 |
 | Units sold | 1,255 |
-| Net sales | ₹83,04,444 |
-| Estimated profit | ₹30,05,221 |
-| Average order value | ₹16,609 |
+| Net sales | ₹83,04,443.50 |
+| Estimated profit | ₹30,05,221.09 |
+| Average order value | ₹16,608.89 |
 | Profit margin | 36.19% |
 
 ## Top-level findings
-- Highest sales category: **Electronics** (₹55,50,814).
-- Highest sales region: **South** (₹24,35,981).
-- Highest sales customer segment: **Loyalty** (₹31,33,488).
-- Profit is calculated as net sales less an estimated synthetic cost; it is not audited financial data.
+- Highest sales category: **Electronics** (₹55,50,813.50).
+- Highest sales region: **South** (₹24,35,981.00).
+- Highest sales customer segment: **Loyalty** (₹31,33,487.50).
+- Profit is net sales less estimated synthetic cost; it is not audited financial data.
 
 ## Tools and workflow
-1. Inspect and validate the CSV using Excel or Python.
+1. Inspect and validate the CSV using Python.
 2. Import the CSV into PostgreSQL as `ecommerce_orders`.
 3. Run [sql/analysis_queries.sql](sql/analysis_queries.sql) to answer the business questions.
 4. Run [python/analysis.py](python/analysis.py) to reproduce the headline metrics and grouped summaries.
-5. Build a dashboard with KPI cards, monthly trend, sales by category, profit by region, top products and slicers.
+5. Use [dashboard/DASHBOARD_BUILD_GUIDE.md](dashboard/DASHBOARD_BUILD_GUIDE.md) and [powerbi/ecommerce_measures.dax](powerbi/ecommerce_measures.dax) to build the Power BI report.
 
 ## Suggested Power BI dashboard
 - KPI cards: Net Sales, Profit, Orders, Average Order Value, Profit Margin.
@@ -67,14 +67,17 @@ Calculated from the supplied synthetic dataset:
 - Donut chart: sales by customer segment.
 - Slicers: order date, category, region and customer segment.
 
-## Limitations
+## Limitations and completion status
 - Synthetic practice data, not real customer or company data.
-- One row represents one order in this starter dataset; each order_id is unique.
-- Costs are estimated using synthetic assumptions. Profit should be treated as illustrative.
-- The data is suitable for demonstrating data cleaning, SQL aggregation and dashboard design, not for real commercial decisions.
+- One row represents one unique order; all 500 order IDs are unique.
+- Costs are estimated using synthetic assumptions. Profit is illustrative.
+- SQL and Python source files, DAX measures and a dashboard build guide are included.
+- A native Power BI `.pbix` report and a genuine Power BI Desktop screenshot are **not yet included**. They must be created and checked in Power BI Desktop; the DAX file and build guide alone are not a completed Power BI report.
 
 ## Repository contents
 - `data/orders.csv` — 500 synthetic order records
-- `sql/analysis_queries.sql` — PostgreSQL business analysis queries
-- `python/analysis.py` — reproducible pandas analysis
+- `sql/analysis_queries.sql` — PostgreSQL setup and business analysis queries
+- `python/analysis.py` — reproducible pandas analysis and data-quality checks
+- `powerbi/ecommerce_measures.dax` — Power BI measures
+- `dashboard/DASHBOARD_BUILD_GUIDE.md` — report layout and validation instructions
 - `README.md` — project guide and headline findings
