@@ -59,7 +59,7 @@ Calculated directly from the supplied synthetic dataset:
 4. Run [python/analysis.py](python/analysis.py) to reproduce the headline metrics and grouped summaries.
 5. Use [dashboard/DASHBOARD_BUILD_GUIDE.md](dashboard/DASHBOARD_BUILD_GUIDE.md) and [powerbi/ecommerce_measures.dax](powerbi/ecommerce_measures.dax) to build the Power BI report.
 
-## Suggested Power BI dashboard
+## Dashboard preview\n\n![Static e-commerce dashboard preview](dashboard/ecommerce_dashboard_preview.svg)\n\nThis SVG is a static design preview based on the dataset; it is not an interactive Power BI report.\n\n## Suggested Power BI dashboard
 - KPI cards: Net Sales, Profit, Orders, Average Order Value, Profit Margin.
 - Line chart: monthly sales and profit.
 - Bar chart: sales by category and region.
@@ -79,5 +79,5 @@ Calculated directly from the supplied synthetic dataset:
 - `sql/analysis_queries.sql` — PostgreSQL setup and business analysis queries
 - `python/analysis.py` — reproducible pandas analysis and data-quality checks
 - `powerbi/ecommerce_measures.dax` — Power BI measures
-- `dashboard/DASHBOARD_BUILD_GUIDE.md` — report layout and validation instructions
+- `dashboard/DASHBOARD_BUILD_GUIDE.md` — report layout and validation instructions\n- `dashboard/ecommerce_dashboard_preview.svg` — static dashboard design preview
 - `README.md` — project guide and headline findings
