@@ -1,0 +1,7 @@
+Total Sales INR = SUM(ecommerce_orders[sales_inr])
+Total Profit INR = SUM(ecommerce_orders[profit_inr])
+Total Orders = DISTINCTCOUNT(ecommerce_orders[order_id])
+Units Sold = SUM(ecommerce_orders[quantity])
+Average Order Value INR = DIVIDE([Total Sales INR], [Total Orders], 0)
+Profit Margin % = DIVIDE([Total Profit INR], [Total Sales INR], 0)
+Average Discount % = AVERAGE(ecommerce_orders[discount_pct])
